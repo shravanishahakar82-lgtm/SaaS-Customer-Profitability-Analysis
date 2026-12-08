@@ -70,6 +70,14 @@ SaaS-Customer-Profitability-Analysis/
 - Classified customers based on profitability and business behavior.
 - Generated actionable insights for pricing optimization and customer retention.
 
+## 📊 Power BI Dashboard
+
+The dashboard provides an overview of customer profitability, revenue performance, cloud infrastructure costs, and customer segmentation.
+
+### Dashboard Preview
+<img width="1301" height="727" alt="image" src="https://github.com/user-attachments/assets/ef22fd75-ed68-4db6-bb62-f8c30fbf130d" />
+
+
 ## 👩‍💻 Author
 Shravani Shahakar
 
